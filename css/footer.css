@@ -1,0 +1,220 @@
+/* ======== Footer Styles with !important ======== */
+
+/* الفوتر الرئيسي */
+.footer_2 {
+  background: #f9f6f2 !important; /* خلفية فاتحة دافئة */
+  padding-top: 70px !important;
+  color: #111111 !important; /* نص داكن */
+}
+
+/* الأعمدة */
+
+.footer_2 .wsus__footer_content h5 {
+  border-bottom: 2px solid #eee;
+  display: inline-block;
+}
+
+.footer_2 .wsus__footer_content h5,
+.footer_2 .wsus__footer_content p,
+.footer_2 .wsus__footer_content .action,
+.footer_2 .wsus__footer_content p,
+.footer_2 .wsus__footer_bottom p {
+  color: #ffffffde;
+}
+
+/* عناوين رئيسية */
+.footer_2 h3,
+.footer_2 h5 {
+  font-weight: 700 !important;
+  color: #111111 !important; /* أسود داكن */
+}
+
+/* نصوص فرعية وروابط */
+.footer_2 p,
+.footer_2 a,
+.footer_2 .wsus__footer_menu li a,
+.footer_2 .wsus__footer_content_2 p {
+  color: #333333 !important; /* رمادي قريب من الأسود */
+  font-size: 17px !important;
+  line-height: 1.9 !important;
+  transition: all 0.3s ease !important;
+}
+
+.footer_2 .wsus__footer_content p.description {
+  font-size: 17px !important; /* حجم أكبر */
+  line-height: 1.9 !important; /* مسافة بين السطور لسهولة القراءة */
+  color: #333333 !important; /* لون داكن */
+}
+
+.footer_2 a:hover,
+.footer_2 .wsus__footer_menu li a:hover {
+  color: #7c3aed !important; /* بنفسجي عند hover */
+}
+
+/* phone & email */
+.footer_2 .action {
+  display: block !important;
+  margin-bottom: 8px !important;
+  font-weight: 500 !important;
+}
+
+.footer_2 .action i {
+  margin-left: 5px !important;
+  color: #7c3aed !important;
+}
+.footer_2 {
+  margin-top: 70px;
+  background: #0b2c3d;
+}
+
+.footer_2 form {
+  position: relative;
+  width: 100%;
+  margin: 15px 0px 25px 0px;
+  direction: rtl;
+}
+
+.footer_2 form input {
+  width: 100%;
+  padding: 17px 20px;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 30px;
+  -webkit-border-radius: 30px;
+  -moz-border-radius: 30px;
+  -ms-border-radius: 30px;
+  -o-border-radius: 30px;
+  border: none;
+  text-align: right;
+  padding-right: 130px;
+}
+
+.footer_2 form button {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%; /* نفس ارتفاع الـ input */
+  width: 120px; /* عرض الزر */
+  border-radius: 30px;
+  font-size: 16px;
+}
+
+/* logo + heart */
+.footer-logo-container {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  margin-bottom: 20px !important;
+}
+
+.footer-logo {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.heart-icon {
+  color: #7c3aed !important;
+  font-size: 22px !important;
+}
+
+.brand-name {
+  font-size: 24px !important;
+  font-weight: bold !important;
+  background: linear-gradient(to right, #7c3aed, #8b5cf6) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  font-family: "Cairo", sans-serif !important;
+}
+
+/* social icons مع border circle */
+.footer_2 .wsus__footer_social {
+  display: flex !important;
+  margin-top: 10px !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+/*.footer_2 .wsus__footer_social li {
+    margin-right: 10px !important;
+}*/
+
+.footer_2 .wsus__footer_social li a {
+  width: 40px !important;
+  height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 50% !important;
+  border: 2px solid #7c3aed !important; /* دائرة border بنفسجي */
+  color: #7c3aed !important;
+  font-size: 16px !important;
+  transition: all 0.3s ease !important;
+  background: transparent !important; /* بدون خلفية */
+}
+
+.footer_2 .wsus__footer_social li a:hover {
+  color: #fff !important;
+}
+
+.footer_2 .wsus__footer_social li a.facebook:hover {
+  background: #1b4f9b !important;
+  border-color: #1b4f9b !important;
+}
+.footer_2 .wsus__footer_social li a.twitter:hover {
+  background: #00adef !important;
+  border-color: #00adef !important;
+}
+.footer_2 .wsus__footer_social li a.whatsapp:hover {
+  background: #26cb46 !important;
+  border-color: #26cb46 !important;
+}
+
+/* الخط الفاصل قبل footer bottom */
+.footer-divider {
+  border-top: 2px solid #7c3aed !important;
+  margin: 20px 0 !important;
+}
+
+/* الفوتر السفلي */
+.footer_2 .wsus__footer_bottom {
+  background: #7c3aed !important; /* بنفسجي موف */
+  padding: 20px 0 !important;
+  text-align: center !important;
+}
+
+.footer_2 .wsus__footer_bottom p {
+  color: #fff !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+}
+
+.footer_2 .wsus__footer_social {
+  gap: 12px !important;
+}
+
+.footer_2 .wsus__footer_social li {
+  margin: 0 !important;
+}
+/* ================== FIX SUBSCRIBE BUTTON ISSUE ================== */
+.common_btn {
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(107, 33, 168, 0.9);
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  outline: none;
+  transition: all linear 0.3s;
+  -webkit-transition: all linear 0.3s ease;
+  -moz-transition: all linear 0.3s ease;
+  -ms-transition: all linear 0.3s ease;
+  -o-transition: all linear 0.3s ease;
+}
+
+.common_btn:hover {
+  color: #fff;
+  background: rgb(2, 82, 122);
+}
